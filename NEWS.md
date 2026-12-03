@@ -1,5 +1,14 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# tibble 3.3.1.9035
+
+## Chore
+
+- Auto-update from GitHub Actions.
+
+  Run: https://github.com/hqy0421/r-69a527594b3ce881fe1c/actions/runs/46987167395
+
+
 # tibble 3.3.1.9034
 
 ## Chore
